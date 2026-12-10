@@ -119,3 +119,6 @@ test-vault/
 
 # VSCode
 .vscode/ 
+
+# Generated plugin bundle
+/main.js
